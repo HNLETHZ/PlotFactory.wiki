@@ -2,7 +2,7 @@ Welcome to the PlotFactory wiki!
 
 This should serve as a simple documentation for using the PlotFactory.
 
-All plot scripts should be called as plot_nameoftheplot.py
+All plot scripts should be named as plot_nameoftheplot.py
 
 After importing the module plotfactory.py, you will have access to the following functions:
 
