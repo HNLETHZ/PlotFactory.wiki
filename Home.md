@@ -1,6 +1,11 @@
 Welcome to the PlotFactory wiki!
 
-This should serve as a simple documentation for the functions callable from plotfactory.py
+This should serve as a simple documentation for using the PlotFactory.
+
+All plot scripts should be called as plot_nameoftheplot.py
+
+After importing the module plotfactory.py, you will have access to the following functions:
+
 
 **makechain(allsamples):**
 Returns a TChain object which either contains all samples (allsamples = True) or a selected sample (allsamples = False) with different displacements. 
